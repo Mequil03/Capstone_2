@@ -28,10 +28,10 @@ Capstone 2 focuses on Python coding through Jupyter Notebook. This is similar to
 - Marketing recommendations
 
 ## Core Analysis
--Florida has the most revenue, specifically in Miami
--Texas has the most revenue in Beaumont, the least in Dalls
--Our highest product revenue is Technology & Accessories
--Our lowest product revenue is Books(General)
+- Florida has the most revenue, specifically in Miami
+- Texas has the most revenue in Beaumont, the least in Dalls
+- Our highest product revenue is Technology & Accessories
+- Our lowest product revenue is Books(General)
 
 ## Video Presentation
 Here is my 10-minute video presentation:
