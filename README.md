@@ -35,7 +35,7 @@ Capstone 2 focuses on Python coding through Jupyter Notebook. This is similar to
 
 ## Video Presentation
 Here is my 10-minute video presentation:
-
+https://yearuptemp-my.sharepoint.com/:p:/g/personal/mgriffin_my_yearupunited_org/IQC3l2NKE_HJRaUpWHc9Wwz6AWBUaND6Iz-JkVuwlvo_bxI?e=l9RYn0
 Please give me any feedback! Thank you!
 ## Charts & Final Delivery
 https://jupyter.org/try-jupyter/lab/index.html?path=notebooks%2Fgriffin_sales_analysis.ipynb
