@@ -11,8 +11,6 @@ Capstone 2 focuses on Python coding through Jupyter Notebook. This is similar to
 - Evaluating product category performance
 - Recommending market strategies for the future
 
-## Core Analysis
-
 ## Tools
 - Python
 - Jupyter Notebook
@@ -29,7 +27,15 @@ Capstone 2 focuses on Python coding through Jupyter Notebook. This is similar to
 - Data visualizations
 - Marketing recommendations
 
+## Core Analysis
+-Florida has the most revenue, specifically in Miami
+-Texas has the most revenue in Beaumont, the least in Dalls
+-Our highest product revenue is Technology & Accessories
+-Our lowest product revenue is Books(General)
+
 ## Video Presentation
+Here is my 10-minute video presentation:
 
-## Charts, Videos, and Final Delivery
-
+Please give me any feedback! Thank you!
+## Charts & Final Delivery
+https://jupyter.org/try-jupyter/lab/index.html?path=notebooks%2Fgriffin_sales_analysis.ipynb
